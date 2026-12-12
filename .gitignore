@@ -1,0 +1,17 @@
+﻿# Build output
+AndroidRemote.exe
+*.exe
+dist/
+
+# Third-party scrcpy / ADB runtime (see README for setup)
+scrcpy-win64-v3.3.4/
+
+# Runtime logs
+*.log
+
+# IDE / OS artifacts
+.vs/
+bin/
+obj/
+Thumbs.db
+Desktop.ini
